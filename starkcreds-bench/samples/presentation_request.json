@@ -1,0 +1,172 @@
+{
+  "nonce": [
+    82,
+    233,
+    253,
+    141,
+    230,
+    237,
+    198,
+    106,
+    223,
+    111,
+    5,
+    37,
+    150,
+    222,
+    4,
+    78
+  ],
+  "requested_attributes": {
+    "age": true,
+    "name": true
+  },
+  "schema_id": {
+    "id": "56208d03a4e112e3839ad62af1e3b992",
+    "statements": {
+      "0f46572b105a7e4c8ddc54b5f37e1a79": {
+        "Membership": {
+          "accumulator": "a41c5f1a5bbf586218114e03c46113af871e0fdd4a5152769700e6ce3f34054dfce679572146684dbb127d1f40ebcb69",
+          "claim": 2,
+          "id": "0f46572b105a7e4c8ddc54b5f37e1a79",
+          "reference_id": "e76678fff4c2697d3b8c1606550647a0",
+          "verification_key": "800e3dd94043439ae3d55aa7ecffc1edaaee3e9e1f0c6d538dacd7064d3a73cdd63916bb3cc9e877315c91fd38339d73195996ffbe5329fa109cc36222552a233dfc54670bb0b12e64fa85e7856bbc5d5d533935f2e717fb4af95b209b391c05"
+        }
+      },
+      "3e34a78a90bb57cc196c88b9bd0adaf6": {
+        "Revocation": {
+          "accumulator": "af5b5ab65ca70a1e646e226565ef5d6f2e076f25a9c6cb2f5b539db5939900da8f6f4e5d71cb189f837772308e7c6bdd",
+          "claim": 0,
+          "id": "3e34a78a90bb57cc196c88b9bd0adaf6",
+          "reference_id": "e76678fff4c2697d3b8c1606550647a0",
+          "verification_key": "aff1642fe3a2983e026e2dffc8be7dde9ede868d673e5576a6eda097d982dbc7c5a27763666c3b11a3f6f9bd7f2c14f307e61c02a6eb4ca9e1978fa0d44bea8eeee848e760c4d31529275f6e2c1a7ab3a00976e429cc64354c3e20f0f0db60b4"
+        }
+      },
+      "b71103e137fcee16d0384e1c26f0ab11": {
+        "Range": {
+          "claim": 3,
+          "id": "b71103e137fcee16d0384e1c26f0ab11",
+          "lower": 0,
+          "reference_id": "d149e70a989f281e9d0e0944c5ce4ad7",
+          "signature_id": "e76678fff4c2697d3b8c1606550647a0",
+          "upper": 44829
+        }
+      },
+      "d149e70a989f281e9d0e0944c5ce4ad7": {
+        "Commitment": {
+          "blinder_generator": "96fbd3af691d823a8abff38ce7f24566187b890f5417da3f6a97c2a772172ce6ee72567cfcaf0daae12cdf77de47511c",
+          "claim": 3,
+          "id": "d149e70a989f281e9d0e0944c5ce4ad7",
+          "message_generator": "b8d9649d22ec777e2e44901c008586d1f101da619fe2036eda26a71f01b27ef9e74b36b51f2dd13406e93fe00de1fee9",
+          "reference_id": "e76678fff4c2697d3b8c1606550647a0"
+        }
+      },
+      "e76678fff4c2697d3b8c1606550647a0": {
+        "Signature": {
+          "disclosed": [
+            "name"
+          ],
+          "id": "e76678fff4c2697d3b8c1606550647a0",
+          "issuer": {
+            "id": "aa0f0f048c981a42759c42714e6d4090",
+            "revocation_registry": "af5b5ab65ca70a1e646e226565ef5d6f2e076f25a9c6cb2f5b539db5939900da8f6f4e5d71cb189f837772308e7c6bdd",
+            "revocation_verifying_key": "aff1642fe3a2983e026e2dffc8be7dde9ede868d673e5576a6eda097d982dbc7c5a27763666c3b11a3f6f9bd7f2c14f307e61c02a6eb4ca9e1978fa0d44bea8eeee848e760c4d31529275f6e2c1a7ab3a00976e429cc64354c3e20f0f0db60b4",
+            "schema": {
+              "blind_claims": [
+                "country_of_birth"
+              ],
+              "claim_indices": [
+                "identifier",
+                "name",
+                "address",
+                "age",
+                "country_of_birth"
+              ],
+              "claims": [
+                {
+                  "claim_type": "Revocation",
+                  "label": "identifier",
+                  "print_friendly": false
+                },
+                {
+                  "claim_type": "Hashed",
+                  "label": "name",
+                  "print_friendly": true,
+                  "validators": [
+                    {
+                      "Length": {
+                        "max": 255,
+                        "min": 3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "claim_type": "Hashed",
+                  "label": "address",
+                  "print_friendly": true,
+                  "validators": [
+                    {
+                      "Length": {
+                        "max": 255
+                      }
+                    }
+                  ]
+                },
+                {
+                  "claim_type": "Number",
+                  "label": "age",
+                  "print_friendly": true,
+                  "validators": [
+                    {
+                      "Range": {
+                        "max": 65535,
+                        "min": 0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "claim_type": "Hashed",
+                  "label": "country_of_birth",
+                  "print_friendly": false,
+                  "validators": [
+                    {
+                      "Length": {
+                        "max": 2,
+                        "min": 2
+                      }
+                    }
+                  ]
+                }
+              ],
+              "description": "A basic identity credential with name, address, age, and country of birth.",
+              "id": "6088aae641e06684b8bc24ca3870e66e",
+              "label": "Basic Identity Credential"
+            },
+            "verifiable_encryption_key": "881c3e36f55b0df9bc0ac2fd75c567fbd1aa9bafe81db667e0cdb97716d43386b0e1b56cb5bfae6408864f72f60320b5",
+            "verifying_key": {
+              "w": "87a7e4ae5bff9b1463476ba8d5f4cd8fe24f6f52113ce959da03ffa45583372b531b15ac14b003bb53d9ec3f828ada1a0782a3ca9e26f84869a268d13fa891f556add2ded97e2feacbe81c01d3096ad37dc0c540a98b34930bf0c9d6682989b0",
+              "y": [
+                "ae8985374b4a18e5df613568850910b0176bfc3e9d57bded0594fb62d9b7609ed2898b5673f77291ede72689b531de2c",
+                "92c24a3e157f88bd253bac7a30a385e44cf1649c1450e0dff8ab1b19b1c34585c0be7169ce40c0b53ae5c28893a73bce",
+                "a150d50f02398bbe34a05ba8fa538c00dc93cf566cf28e04e54b22202976398e6d9b27d1bc5e827fad4e921aa461406a",
+                "ab140f8a4d338295b23545846973809aabc08fe0f698a926de4c67021925f485b303ad12da401d6d5870cdafdbee816e",
+                "a30459b19dba5b20e6c45e2917ddbce6d2fc411724bf59c2b789925d530429be9dbeb8ecbfc42a568fd609dcbdb380f3"
+              ]
+            }
+          }
+        }
+      },
+      "e7fc3bfe160cd939a91595e33070230e": {
+        "VerifiableEncryption": {
+          "claim": 0,
+          "encryption_key": "881c3e36f55b0df9bc0ac2fd75c567fbd1aa9bafe81db667e0cdb97716d43386b0e1b56cb5bfae6408864f72f60320b5",
+          "id": "e7fc3bfe160cd939a91595e33070230e",
+          "message_generator": "97f1d3a73197d7942695638c4fa9ac0fc3688c4f9774b905a14e3a3f171bac586c55e83ff97a1aeffb3af00adb22c6bb",
+          "reference_id": "e76678fff4c2697d3b8c1606550647a0"
+        }
+      }
+    }
+  }
+}

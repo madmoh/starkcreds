@@ -1,0 +1,20 @@
+[package]
+name = "verifier_program"
+version = "0.1.0"
+edition = "2024_07"
+
+[cairo]
+enable-gas = false
+
+[dependencies]
+starknet = "2.11.4"
+cairo_execute = "2.11.4"
+
+[[target.executable]]
+name = "verifier_program"
+function = "verifier_program::verify_and_compute"
+
+[lib]
+sierra = true        # Enable Sierra codegen.
+casm = true         # Enable CASM codegen.
+sierra-text = true  # Enable textual Sierra codegen.
